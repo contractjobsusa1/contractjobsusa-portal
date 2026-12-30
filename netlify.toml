@@ -9,3 +9,48 @@
   for = "/.netlify/functions/*"
   [headers.values]
     Cache-Control = "public, max-age=300, stale-while-revalidate=1800"
+
+    [[redirects]]
+  from = "/about.html"
+  to = "/about"
+  status = 301
+
+[[redirects]]
+  from = "/career-resources.html"
+  to = "/career-resources"
+  status = 301
+
+[[redirects]]
+  from = "/contact.html"
+  to = "/contact"
+  status = 301
+
+[[redirects]]
+  from = "/employers.html"
+  to = "/employers"
+  status = 301
+
+[[redirects]]
+  from = "/it-jobs.html"
+  to = "/it-jobs"
+  status = 301
+
+[[redirects]]
+  from = "/jobs.html"
+  to = "/jobs"
+  status = 301
+
+[[redirects]]
+  from = "/non-it-jobs.html"
+  to = "/non-it-jobs"
+  status = 301
+
+[[redirects]]
+  from = "/privacy.html"
+  to = "/privacy"
+  status = 301
+
+[[redirects]]
+  from = "/terms.html"
+  to = "/terms"
+  status = 301
